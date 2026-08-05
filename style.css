@@ -1,0 +1,2135 @@
+body {
+  margin: 0px;
+  border: 3px solid black;
+  font-family: EXO, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec1 {
+  background-color: #fff085;
+  width: 100%;
+  position: relative;
+}
+.background-box1 {
+  position: absolute;
+  top: 130px;
+  right: 60px;
+  transform: rotate(40deg);
+  opacity: 0.2;
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
+.background-box2 {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  transform: rotate(10deg);
+  opacity: 0.2;
+  width: 100px;
+  height: 100px;
+  background-color: black;
+}
+.background-box3 {
+  position: absolute;
+  bottom: 160px;
+  left: 160px;
+  transform: rotate(10deg);
+  opacity: 0.2;
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  z-index: 1;
+}
+/* ................................................................................................................................... */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.nav-section {
+  width: 100%;
+}
+.nav {
+  width: 95%;
+  margin: auto;
+  padding: 12px 0px;
+}
+.nav-container {
+  position: fixed;
+  top: opx;
+  left: 0px;
+  right: 0px;
+  z-index: 9999;
+  border: solid 3px black;
+  border-radius: 16px;
+  background-color: white;
+  padding: 0px 16px;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  margin: auto;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  width: 40%;
+  justify-content: space-between;
+  visibility: hidden;
+  position: fixed;
+}
+.link1 {
+  width: 15%;
+  font-weight: 700;
+}
+.link2 {
+  width: 34%;
+  font-weight: 700;
+}
+.link3 {
+  width: 20%;
+  font-weight: 700;
+}
+.link4 {
+  width: 20%;
+  font-weight: 700;
+}
+.nav-button {
+  width: 16%;
+  visibility: hidden;
+  position: fixed;
+}
+.subscribe {
+  cursor: pointer;
+  background-color: #ffd15b;
+  border: 3px solid black;
+  border-radius: 24px;
+  padding: 12px 8px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+.subscribe:hover {
+  transform: translate(3px, 3px);
+}
+.nav-h3 {
+  font-size: 22px;
+  font-weight: 900;
+  width: 60%;
+}
+.span-review {
+  color: #ff6900;
+}
+.svg-container {
+  padding: 10px;
+  height: fit-content;
+  background-color: white;
+  width: 50px;
+  border: solid 3px black;
+  border-radius: 5px;
+  box-shadow: 4px 5px 1px black;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.svg-container:hover {
+  transform: translate(3px, 3px);
+}
+svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.trending {
+  width: 100%;
+  padding: 0px 40px;
+  padding-top: 100px;
+}
+
+.trending-container {
+  transform: rotate(-4deg);
+  background-color: black;
+  color: white;
+  width: fit-content;
+  padding: 1px 16px;
+  border: 2px solid #000;
+  box-shadow: 3px 3px #000;
+}
+.trending-p {
+  text-shadow: 0.5px 0.5px 2px white;
+  font-size: 12px;
+  font-weight: 900px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.title {
+  width: 94%;
+  margin: auto;
+  padding: 2px 0px;
+  padding-left: 16px;
+}
+.title-h1 {
+  font-size: 60px;
+  font-weight: 900;
+  text-shadow: 2px 5px 2px black;
+}
+h1 .thoughts {
+  color: #e7000b;
+}
+h1 .bold {
+  color: #155dfc;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.description {
+  width: 100%;
+}
+.description-container {
+  width: 85%;
+  margin: auto;
+  background-color: white;
+  border: 3px solid #000;
+  box-shadow: 5px 3px 1px #000;
+}
+.description-p {
+  font-size: 24px;
+  padding: 1px 8px;
+  font-weight: 500;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.buttoms {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.buttom-l {
+  width: 48%;
+}
+.startreading {
+  cursor: pointer;
+}
+
+.watchintro {
+  cursor: pointer;
+}
+.buttom-r {
+  width: 48%;
+}
+.buttom-l-container {
+  padding-top: 16px;
+  text-align: center;
+}
+.buttom-r-container {
+  padding-top: 16px;
+  text-align: center;
+}
+.startreading {
+  color: white;
+  border: 5px solid black;
+  box-shadow: 5px 5px 0px black;
+  background-color: black;
+  font-size: 24px;
+  font-weight: 700;
+  padding: 12px 22px;
+  transition: 0.2s;
+  position: relative;
+}
+.startreading:hover {
+  box-shadow: 0px 0px 0px black;
+  transform: translate(5px, 5px);
+}
+.watchintro {
+  color: black;
+  border: 5px solid black;
+  box-shadow: 5px 5px 0px black;
+  background-color: white;
+  font-size: 24px;
+  font-weight: 700;
+  padding: 12px 12px;
+  position: relative;
+  transition: 0.2s;
+}
+.watchintro:hover {
+  box-shadow: 0px 0px 0px black;
+  transform: translate(5px, 5px);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.hero-pic {
+  padding: 64px 0px;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+img {
+  width: 100%;
+}
+.featured {
+  padding: 8px 16px;
+  position: absolute;
+  top: 52px;
+  left: 320px;
+  text-align: center;
+  background-color: #fb2c36;
+  color: white;
+  border: 3px solid black;
+  box-shadow: 6px 4px 1px black;
+  transform: rotate(16deg);
+  z-index: 40;
+}
+
+.pic-container {
+  width: 85%;
+  margin: auto;
+  border: 3px solid black;
+  box-shadow: 8px 8px 1px black;
+  transition: 0.2s;
+  position: relative;
+}
+.pic-container:hover {
+  transform: translate(-3px, -3px);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec2 {
+  border-top: solid black 3px;
+  width: 100%;
+}
+.sec2-l {
+  width: 98%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+.sec2-h {
+  width: 100%;
+  padding-left: 20px;
+}
+.sec2-h-container {
+  font-weight: 800;
+  font-size: 32px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec2-user {
+  width: 98%;
+  margin: auto;
+  padding: 12px;
+}
+.user-container {
+  padding: 20px 0px;
+  width: 98%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+  position: relative;
+  transition: 0.2s;
+}
+.user-container:hover {
+  transform: translate(-2px, -2px);
+}
+
+.user-pic-container {
+  width: 45%;
+  padding: 70px 30px;
+  position: relative;
+}
+.user-pic {
+  border: black solid 3px;
+}
+.new {
+  position: absolute;
+  top: 50px;
+  left: 115px;
+  font-weight: 700;
+  transform: rotate(8deg);
+  width: fit-content;
+  background-color: #fb2c36;
+  padding: 4px 8px;
+  border: black solid 3px;
+}
+.tech {
+  position: absolute;
+  bottom: 20px;
+  width: fit-content;
+  background-color: #ffdf20;
+  padding: 4px 8px;
+  border: black solid 3px;
+  box-shadow: 6px 2px 1px black;
+}
+.user-h {
+  font-size: 18px;
+  font-weight: 800;
+  padding: 10px;
+}
+.user-p {
+  padding: 8px 0px;
+  padding-left: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.by {
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.by-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.date {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.date-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.time {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.time-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.like {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.svg-like {
+  color: red;
+}
+.like-data {
+  color: red;
+  font-size: 14px;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec2-ag {
+  width: 98%;
+  margin: auto;
+  padding: 12px;
+}
+.ag-container {
+  padding: 20px 0px;
+  width: 98%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+  position: relative;
+  transition: 0.2s;
+}
+.ag-container:hover {
+  transform: translate(-2px, -2px);
+}
+.ag-pic-container {
+  width: 45%;
+  padding: 70px 30px;
+  position: relative;
+}
+.ag-pic {
+  border: black solid 3px;
+}
+.hot {
+  position: absolute;
+  top: 50px;
+  left: 115px;
+  font-weight: 700;
+  transform: rotate(-8deg);
+  width: fit-content;
+  background-color: #2b7fff;
+  padding: 4px 8px;
+  border: black solid 3px;
+}
+.design {
+  position: absolute;
+  bottom: 20px;
+  width: fit-content;
+  background-color: #7bf1a8;
+  padding: 4px 8px;
+  border: black solid 3px;
+  box-shadow: 6px 2px 1px black;
+}
+.ag-h {
+  font-size: 18px;
+  font-weight: 800;
+  padding: 10px;
+}
+.ag-p {
+  padding: 8px 0px;
+  padding-left: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.by {
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.by-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.date {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.date-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.time {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.time-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.like {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.svg-like {
+  color: red;
+}
+.like-data {
+  color: red;
+  font-size: 14px;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec2-anti {
+  width: 98%;
+  margin: auto;
+  padding: 12px;
+}
+.anti-container {
+  padding: 20px 0px;
+  width: 98%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+  position: relative;
+  transition: 0.2s;
+}
+.anti-container:hover {
+  transform: translate(-2px, -2px);
+}
+.anti-pic-container {
+  width: 45%;
+  padding: 70px 30px;
+  position: relative;
+}
+.anti-pic {
+  border: black solid 3px;
+}
+.viral {
+  position: absolute;
+  top: 50px;
+  left: 115px;
+  font-weight: 700;
+  transform: rotate(32deg);
+  width: fit-content;
+  background-color: #ad46ff;
+  padding: 4px 8px;
+  border: black solid 3px;
+}
+.culture {
+  position: absolute;
+  bottom: 20px;
+  width: fit-content;
+  background-color: #fda5d5;
+  padding: 4px 8px;
+  border: black solid 3px;
+  box-shadow: 6px 2px 1px black;
+}
+.anti-h {
+  font-size: 18px;
+  font-weight: 800;
+  padding: 10px;
+}
+.anti-p {
+  padding: 8px 0px;
+  padding-left: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.by {
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.by-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.date {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.date-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.time {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.time-data {
+  font-size: 14px;
+  font-weight: 600;
+}
+.like {
+  padding-top: 6px;
+  padding-left: 10px;
+  width: 50%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.svg-like {
+  color: red;
+}
+.like-data {
+  color: red;
+  font-size: 14px;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.plus-container {
+  width: 55%;
+  margin: auto;
+  padding: 20px 0px;
+}
+.plus-button {
+  background-color: black;
+  color: white;
+  font-size: 16;
+  text-shadow: 1px 1px 0px white;
+  box-shadow: 5px 5px 0px black;
+  font-weight: 700;
+  padding: 24px 16px;
+  width: 100%;
+  border: solid 1px black;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+}
+.plus-button:hover {
+  box-shadow: 0px 0px 0px black;
+  transform: translate(5px, 5px);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec2-r {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+  padding: 30px 0px;
+}
+.sec2-r-trending {
+  padding: 12px;
+  background-color: white;
+  width: 90%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+}
+.trending-h {
+  padding-left: 20px;
+}
+.trending1 {
+  padding: 12px 0px;
+  display: flex;
+  gap: 12px;
+  padding-left: 20px;
+}
+.trending2 {
+  padding: 12px 0px;
+  display: flex;
+  gap: 12px;
+  padding-left: 20px;
+}
+.trending3 {
+  padding: 12px 0px;
+  display: flex;
+  gap: 12px;
+  padding-left: 20px;
+}
+.trending-h4 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.trending1-l {
+  color: #fb2c36;
+  font-size: 40px;
+  font-weight: 900;
+}
+.trending2-l {
+  color: #2b7fff;
+  font-size: 40px;
+  font-weight: 900;
+}
+.trending3-l {
+  color: #ad46ff;
+  font-size: 40px;
+  font-weight: 900;
+}
+.trending1-r {
+  align-content: center;
+}
+.trending2-r {
+  align-content: center;
+}
+.trending3-r {
+  align-content: center;
+}
+.trending1-r-u {
+  font-size: 18px;
+  font-weight: 800;
+}
+.trending2-r-u {
+  font-size: 18px;
+  font-weight: 800;
+}
+.trending3-r-u {
+  font-size: 18px;
+  font-weight: 800;
+}
+.trending1-r-l {
+  font-size: 14px;
+}
+.trending1-r-l {
+  font-size: 14px;
+}
+.trending3-r-l {
+  font-size: 14px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec2-r-categories {
+  padding-top: 12px;
+  padding-bottom: 20px;
+  background-color: white;
+  width: 90%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+}
+.categories-h {
+  padding-left: 20px;
+}
+.categories-h4 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 12px;
+}
+.categories1 {
+  background-color: #fef9c2;
+  font-weight: 700;
+  width: 90%;
+  margin: auto;
+  padding: 12px 20px;
+  border: solid black 3.5px;
+  box-shadow: 0px 0px 0px black;
+  transition: 0.2s;
+  position: relative;
+  cursor: pointer;
+}
+.categories1:hover{
+  background-color: #FFDF20;
+  box-shadow: 3px 3px 0px black;
+  transform: translate(-3px , -3px);
+}
+.categories2 {
+  background-color: #dbfce7;
+  font-weight: 700;
+  width: 90%;
+  margin: auto;
+  padding: 12px 20px;
+  border: solid black 3.5px;
+  box-shadow: 0px 0px 0px black;
+  transition: 0.2s;
+  position: relative;
+  cursor: pointer;
+}
+.categories2:hover{
+  background-color: #7BF1A8;
+  box-shadow: 3px 3px 0px black;
+  transform: translate(-3px , -3px);
+}
+.categories3 {
+  background-color:  #fce7f3;
+  font-weight: 700;
+  width: 90%;
+  margin: auto;
+  padding: 12px 20px;
+  border: solid black 3.5px;
+  box-shadow: 0px 0px 0px black;
+  transition: 0.2s;
+  position: relative;
+  cursor: pointer;
+}
+.categories3:hover{
+  background-color: #FDA5D5;
+  box-shadow: 3px 3px 0px black;
+  transform: translate(-3px , -3px);
+}
+.categories4 {
+  background-color:  #dbeafe;
+  font-weight: 700;
+  width: 90%;
+  margin: auto;
+  padding: 12px 20px;
+  border: solid black 3.5px;
+  box-shadow: 0px 0px 0px black;
+  transition: 0.2s;
+  position: relative;
+  cursor: pointer;
+}
+.categories4:hover{
+  background-color: #8EC5FF;
+  box-shadow: 3px 3px 0px black;
+  transform: translate(-3px , -3px);
+}
+.categories5 {
+  background-color:  #f3e8ff;
+  font-weight: 700;
+  width: 90%;
+  margin: auto;
+  padding: 12px 20px;
+  border: solid black 3.5px;
+  box-shadow: 0px 0px 0px black;
+  transition: 0.2s;
+  position: relative;
+  cursor: pointer;
+}
+.categories5:hover{
+  background-color: #DAB2FF;
+  box-shadow: 3px 3px 0px black;
+  transform: translate(-3px , -3px);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec3 {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  background-color: #ffd230;
+  padding-bottom: 30px;
+  border-bottom: solid black 3px;
+  position: relative;
+}
+.sec3-h {
+  width: 90%;
+  margin: auto;
+  padding: 20px 0px;
+}
+.sec3-h-container {
+  text-align: center;
+}
+.sec3-header {
+  font-size: 32px;
+  font-weight: 800;
+}
+.sec3-hp {
+  color: #52564e;
+  font-weight: 600;
+  font-size: 20;
+}
+.empty {
+  background-color: #000;
+  width: 30%;
+  margin: auto;
+  padding: 4px;
+  transform: rotate(2deg);
+}
+.background-box4 {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  transform: rotate(45deg);
+  opacity: 0.2;
+  width: 120px;
+  height: 120px;
+  background-color: black;
+  z-index: 1;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec3-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.sec3-1and2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.sec3-1 {
+  position: relative;
+  padding-top: 40px;
+  background-color: #fef9c2;
+  width: 90%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+  position: relative;
+  transition: 0.2s;
+}
+.sec3-1:hover{
+  transform: translate(-3px, -3px);
+}
+.sec3-1:hover .person1-name{
+  color: #fb2c36;
+}
+
+.person1-pic-container {
+  width: 35%;
+  margin: auto;
+  border: solid black 4px;
+}
+.founder {
+  top: 20px;
+  right: 10px;
+  position: absolute;
+  font-size: 12px;
+  padding: 4px 8px;
+  width: fit-content;
+  color: white;
+  background-color: #fb2c36;
+  border: solid black 4px;
+  transform: rotate(16deg);
+}
+.person1-name {
+  font-size: 28px;
+  font-weight: 800;
+  width: fit-content;
+  margin: auto;
+}
+.person1-jop {
+  width: fit-content;
+  margin: auto;
+  font-size: 16px;
+  font-weight: 500;
+  color: #575552;
+}
+.person1-says {
+  font-weight: 500;
+  text-align: center;
+  width: 90%;
+  margin: auto;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+.person1-links-container {
+  width: 50%;
+  margin: auto;
+  padding: 10px 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.face {
+  box-shadow: 4px 4px 1px black;
+  width: 25%;
+  transition: 0.2s;
+  position: relative;
+}
+.face:hover{
+  transform: translate(2px , 2px);
+}
+.insta {
+  box-shadow: 4px 4px 1px black;
+  width: 25%;
+  transition: 0.2s;
+  position: relative;
+}
+.insta:hover{
+  transform: translate(2px , 2px);
+}
+.twitter {
+  box-shadow: 4px 4px 1px black;
+  width: 25%;
+  transition: 0.2s;
+  position: relative;
+}
+.twitter:hover{
+  transform: translate(2px , 2px);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec3-2 {
+  position: relative;
+  padding: 25px 0px;
+  background-color: #dbfce7;
+  width: 90%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+  position: relative;
+  transition: 0.2s;
+}
+.sec3-2:hover{
+  transform: translate(-3px, -3px);
+}
+.sec3-2:hover .person1-name{
+  color: #2b7fff;
+}
+.person2-pic-container {
+  width: 35%;
+  margin: auto;
+  border: solid black 4px;
+}
+.lead {
+  top: 20px;
+  right: 10px;
+  position: absolute;
+  font-size: 12px;
+  padding: 4px 8px;
+  width: fit-content;
+  color: white;
+  background-color: #2b7fff;
+  border: solid black 4px;
+  transform: rotate(-16deg);
+}
+.person2-name {
+  font-size: 28px;
+  font-weight: 800;
+  width: fit-content;
+  margin: auto;
+}
+.person2-jop {
+  width: fit-content;
+  margin: auto;
+  font-size: 16px;
+  font-weight: 500;
+  color: #575552;
+}
+.person2-says {
+  font-weight: 500;
+  text-align: center;
+  width: 90%;
+  margin: auto;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+.person2-links-container {
+  width: 50%;
+  margin: auto;
+  padding: 10px 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec3-3 {
+  position: relative;
+  padding-top: 40px;
+  background-color: #fce7f3;
+  width: 90%;
+  margin: auto;
+  border: solid black 4px;
+  box-shadow: 8px 4px 1px black;
+  position: relative;
+  transition: 0.2s;
+}
+.sec3-3:hover{
+  transform: translate(-3px, -3px);
+}
+.sec3-3:hover .person1-name{
+  color: #ad46ff;
+}
+.person3-pic-container {
+  width: 35%;
+  margin: auto;
+  border: solid black 4px;
+}
+.viral2 {
+  top: 20px;
+  right: 10px;
+  position: absolute;
+  font-size: 12px;
+  padding: 4px 8px;
+  width: fit-content;
+  color: white;
+  background-color: #ad46ff;
+  border: solid black 4px;
+  transform: rotate(32deg);
+}
+.person3-name {
+  font-size: 28px;
+  font-weight: 800;
+  width: fit-content;
+  margin: auto;
+}
+.person3-jop {
+  width: fit-content;
+  margin: auto;
+  font-size: 16px;
+  font-weight: 500;
+  color: #575552;
+}
+.person3-says {
+  font-weight: 500;
+  text-align: center;
+  width: 90%;
+  margin: auto;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+.person3-links-container {
+  width: 50%;
+  margin: auto;
+  padding: 10px 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4 {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  padding-bottom: 30px;
+  border-bottom: solid black 3px;
+}
+.sec4-h {
+  width: 70%;
+  margin: auto;
+  padding: 20px 0px;
+}
+.sec4-h-container {
+  text-align: center;
+}
+.sec4-header {
+  font-size: 32px;
+  font-weight: 800;
+}
+.sec4-hp {
+  color: #52564e;
+  font-weight: 600;
+  font-size: 20;
+}
+.empty2 {
+  background-color: #000;
+  width: 30%;
+  margin: auto;
+  padding: 4px;
+  transform: rotate(2deg);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-l {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  padding: 30px 0px;
+}
+.sec4-l-1-h {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 32px;
+}
+.sec4-l-2-p {
+  padding: 12px;
+  font-weight: 600;
+  font-size: 20px;
+  border: solid black 3px;
+  box-shadow: 4px 4px 1px black;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-l-3 {
+  padding: 10px 0px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.sec4-l-3-1 {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.sec4-l-3-1-l {
+  padding-left: 12px;
+  width: 15%;
+}
+.svg-true {
+  background-color: #fb2c36;
+  border: 3px solid black;
+  padding: 12px;
+}
+.sec4-l-3-1-r {
+  width: 80%;
+  align-content: center;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-l-3-2 {
+  padding: 12px 0px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.sec4-l-3-2-l {
+  padding-left: 12px;
+  width: 15%;
+}
+.svg-cat {
+  background-color: #2b7fff;
+  border: 3px solid black;
+  padding: 12px;
+}
+.sec4-l-3-2-r {
+  width: 80%;
+  align-content: center;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-l-3-3 {
+  padding: 12px 0px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.sec4-l-3-3-l {
+  padding-left: 12px;
+  width: 15%;
+}
+.svg-star {
+  background-color: #ad46ff;
+  border: 3px solid black;
+  padding: 12px;
+}
+.sec4-l-3-3-r {
+  width: 80%;
+  align-content: center;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-l-3-4 {
+  padding: 12px 0px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.sec4-l-3-4-l {
+  padding-left: 12px;
+  width: 15%;
+}
+.svg-pen {
+  background-color: #00c950;
+  border: 3px solid black;
+  padding: 12px;
+}
+.sec4-l-3-4-r {
+  width: 80%;
+  align-content: center;
+  font-weight: 600;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.join-button {
+  padding-top: 12px;
+  padding-left: 12px;
+  width: 100%;
+  margin: auto;
+}
+.join {
+  background-color: black;
+  color: white;
+  box-shadow: 5px 5px 0px black;
+  border: 1px solid black;
+  font-size: 24px;
+  font-weight: 700;
+  width: 80%;
+  margin: left;
+  padding: 32px 12px;
+  transition: 0.2s;
+  position: relative;
+}
+.join:hover{
+box-shadow: 0px 0px 0px black;
+transform: translate(5px,5px);
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-r {
+  width: 100%;
+  padding: 40px 0px;
+}
+.sec4-r-container {
+  width: 85%;
+  margin: auto;
+  border: 3px solid black;
+  box-shadow: 8px 6px 1px black;
+  padding: 36px 12px;
+}
+.sec4-r-h {
+  width: 85%;
+  margin: auto;
+  font-size: 30px;
+  font-weight: 700;
+  padding: 16px 0px;
+}
+.sec4-r-1 {
+  background-color: #fef2f2;
+  width: 85%;
+  margin: auto;
+  border: 3px solid black;
+  padding: 12px 8px;
+}
+.sec4-r-1-container {
+  padding: 20px 0px;
+}
+.person4-p {
+  font: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+.identity4 {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.identity4-l {
+  width: 20%;
+  border: solid black 3px;
+}
+.identity4-r {
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 75%;
+}
+.identity4-r-u {
+  font-size: 18px;
+  font-weight: 700;
+  align-content: center;
+}
+.identity4-r-l {
+  padding-top: 4px;
+  color: #6e6b76;
+  font-size: 15px;
+  font-weight: 500;
+  align-content: center;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-r-2 {
+  background-color: #eff6ff;
+  width: 85%;
+  margin: auto;
+  border: 3px solid black;
+  padding: 12px 8px;
+}
+.sec4-r-2-container {
+  padding: 20px 0px;
+}
+.person5-p {
+  font: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+.identity5 {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.identity5-l {
+  width: 20%;
+  border: solid black 3px;
+}
+.identity5-r {
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 75%;
+}
+.identity5-r-u {
+  font-size: 18px;
+  font-weight: 700;
+  align-content: center;
+}
+.identity5-r-l {
+  padding-top: 4px;
+  color: #6e6b76;
+  font-size: 15px;
+  font-weight: 500;
+  align-content: center;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec4-r-3 {
+  background-color: #faf5ff;
+  width: 85%;
+  margin: auto;
+  border: 3px solid black;
+  padding: 12px 8px;
+}
+.sec4-r-3-container {
+  padding: 20px 0px;
+}
+.person6-p {
+  font: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+.identity6 {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.identity6-l {
+  width: 20%;
+  border: solid black 3px;
+}
+.identity6-r {
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 75%;
+}
+.identity6-r-u {
+  font-size: 18px;
+  font-weight: 700;
+  align-content: center;
+}
+.identity6-r-l {
+  padding-top: 4px;
+  color: #6e6b76;
+  font-size: 15px;
+  font-weight: 500;
+  align-content: center;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec5 {
+  padding: 20px 0px;
+  background-color: black;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.sec5-container {
+  width: 90%;
+  margin: auto;
+  padding: 20px 0px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.sec5-u-1 {
+  width: 98%;
+  margin: auto;
+  padding: 20px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.sec5-u-1-h {
+  width: 98%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.sec5-u-1-h-l {
+  padding: 16px;
+  width: fit-content;
+  background-color: white;
+}
+.sec5-u-1-h-r {
+  width: 76%;
+  font-weight: 800;
+  font-size: 24px;
+  align-content: center;
+  color: white;
+}
+.sec5-u-1-p {
+  width: 98%;
+  margin: auto;
+  padding: 20px 0px;
+  text-align: left;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec5-u-2 {
+  width: 98%;
+  margin: auto;
+  padding: 20px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.sec5-u-2-h {
+  padding-left: 28px;
+  padding-top: 12px;
+  width: 98%;
+  margin: auto;
+  font-size: 24px;
+  font-weight: 800;
+  color: white;
+}
+ul {
+  color: white;
+  padding: 30px;
+  width: 98%;
+  margin: auto;
+  list-style: none;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 36px;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec5-u-3 {
+  width: 98%;
+  margin: auto;
+  padding: 30px 0px;
+}
+.sec5-u-3-h {
+  color: white;
+  font-weight: 800;
+  font-size: 28px;
+  padding: 30px 0px;
+  padding-left: 20px;
+}
+.sec5-u-3-p {
+  color: white;
+  width: 90%;
+  margin: auto;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 20px 0px;
+}
+.sec-5-u-3-ib {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px 0px;
+}
+input {
+  font-weight: 600;
+  padding: 22px 8px;
+  font-size: 18px;
+  border: solid white 2px;
+  background-color: black;
+}
+.subscribe-button {
+  background-color: #ffdf20;
+  color: black;
+  text-align: center;
+  font: 20px;
+  font-weight: 800;
+  padding: 22px 8px;
+  border: 3px #ffdf20 solid;
+  transition: 0.2s;
+}
+.subscribe-button:hover{
+  scale: 1.03;
+  background-color: rgb(214, 183, 8);
+  border: 3px rgb(214, 183, 8) solid;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec5-line {
+  width: 98%;
+  margin: auto;
+  padding: 2px 0px;
+  background-color: white;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+.sec5-l {
+  padding: 20px 8px;
+  width: 98%;
+  margin: auto;
+}
+.sec5-l-l {
+  font-weight: 700;
+  color: white;
+}
+.sec5-l-r {
+  padding: 20px 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.policy {
+  color: white;
+  font-size: 14px;
+  width: 32%;
+  font-weight: 700;
+}
+.terms {
+  color: white;
+  font-size: 14px;
+  width: 32%;
+  font-weight: 700;
+}
+.cookie {
+  color: white;
+  font-size: 14px;
+  width: 32%;
+  font-weight: 700;
+}
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+/* .................................................................................................................................. */
+@media screen and (768px<=width<=1024px) {
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+  .nav-links {
+    visibility: hidden;
+  }
+  .nav-button {
+    visibility: hidden;
+  }
+  .trending {
+    padding-left: 100px;
+  }
+  .title {
+    width: 80%;
+    margin: left;
+  }
+  .buttoms {
+    justify-content: space-around;
+  }
+  .buttom-l {
+    width: 40%;
+  }
+  .buttom-r {
+    width: 40%;
+  }
+  .featured {
+    left: 608px;
+  }
+  .new {
+    left: 245px;
+  }
+  .hot {
+    left: 245px;
+  }
+  .viral {
+    left: 230px;
+  }
+  .person1-links-container {
+    width: 30%;
+  }
+  .person2-links-container {
+    width: 30%;
+  }
+  .person3-links-container {
+    width: 30%;
+  }
+  .sec4-l-3-1-l {
+    width: 10%;
+  }
+  .sec4-l-3-2-l {
+    width: 10%;
+  }
+  .sec4-l-3-3-l {
+    width: 10%;
+  }
+  .sec4-l-3-4-l {
+    width: 10%;
+  }
+  .join {
+    width: 50%;
+  }
+  .identity4-l {
+    width: 12%;
+  }
+  .identity5-l {
+    width: 12%;
+  }
+  .identity6-l {
+    width: 12%;
+  }
+  .sec5-container {
+    width: 98%;
+  }
+  .sec5-u-1 {
+    width: 90%;
+  }
+  .sec5-u-1-h-r {
+    width: 85%;
+  }
+  .sec5-u-1-p {
+    font-size: 24px;
+    padding-top: 50px;
+  }
+  .sec5-mix-u2-u3 {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  .sec5-u-2 {
+    width: 48%;
+  }
+  .sec5-u-3 {
+    width: 48%;
+  }
+  .sec5-l-l {
+    text-align: center;
+  }
+  .sec5-l-r {
+    width: 60%;
+    margin: auto;
+  }
+}
+
+@media screen and (1024px<=width<=1200px) {
+  .sec1-main {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 0px;
+  }
+  .nav-links {
+    visibility: hidden;
+  }
+  .nav-button {
+    visibility: hidden;
+  }
+  .sec1-l {
+    width: 50%;
+  }
+  .sec1-r {
+    transform: rotate(4deg);
+    padding-top: 200px;
+    width: 50%;
+  }
+  .background-box3 {
+    bottom: 80px;
+    z-index: -1;
+  }
+  .sec2 {
+    padding-bottom: 30px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 3px solid black;
+  }
+  .sec2-l {
+    padding-top: 30px;
+    width: 65%;
+  }
+  .sec2-r {
+    height: fit-content;
+    width: 35%;
+    padding-top: 141px;
+    position: sticky;
+    top: 0px;
+  }
+  .new {
+    left: 200px;
+  }
+  .hot {
+    left: 200px;
+  }
+  .viral {
+    left: 200px;
+  }
+  .sec3-1and2 {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sec3-1 {
+    width: 40%;
+  }
+  .sec3-2 {
+    width: 40%;
+  }
+  .sec3-3 {
+    width: 40%;
+  }
+  .sec4-landr {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sec4-l {
+    padding-left: 20px;
+    width: 55%;
+  }
+  .sec4-r {
+    width: 45%;
+  }
+  .sec4-l-3-1-l {
+    width: 12%;
+  }
+  .sec4-l-3-2-l {
+    width: 12%;
+  }
+  .sec4-l-3-3-l {
+    width: 12%;
+  }
+  .sec4-l-3-4-l {
+    width: 12%;
+  }
+
+  .sec5-container {
+    width: 98%;
+  }
+  .sec5-upper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sec5-u-1 {
+    width: 28%;
+  }
+  .sec5-mix-u2-u3 {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 90px;
+    width: 72%;
+  }
+  .sec5-u-2 {
+    width: 25%;
+  }
+  .sec5-u-3 {
+    width: 70%;
+  }
+  .sec5-u-2-h {
+    padding-left: 0px;
+  }
+  .sec5-l {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+  }
+  .sec5-l-l {
+    width: 100%;
+  }
+  .sec5-l-r {
+    margin: auto;
+    width: 55%;
+  }
+}
+
+@media screen and (width>=1200px) {
+  .nav-container {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+  .nav-h3 {
+    width: 30%;
+  }
+  .svg-container {
+    visibility: hidden;
+    position: fixed;
+  }
+  .nav-links {
+    position: static;
+    width: 40%;
+    visibility: visible;
+  }
+  .nav-button {
+    position: static;
+    width: 20%;
+    visibility: visible;
+    padding-left: 40px;
+  }
+  .buttom-r {
+    width: 50%;
+  }
+  .buttom-l {
+    width: 50%;
+  }
+  .watchintro {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .featured {
+    left: 430px;
+    transform: rotate(32deg);
+  }
+  .background-box2 {
+    left: 200px;
+  }
+  .sec1-main {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 0px;
+  }
+  .sec1-l {
+    width: 50%;
+  }
+  .sec1-r {
+    transform: rotate(4deg);
+    padding-top: 200px;
+    width: 50%;
+  }
+  .background-box3 {
+    bottom: 80px;
+    z-index: -1;
+  }
+  .startreading {
+    padding: 24px 0px;
+  }
+  .watchintro {
+    padding: 24px 20px;
+  }
+  .sec2 {
+    padding-bottom: 30px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 3px solid black;
+  }
+  .sec2-l {
+    padding-top: 30px;
+    width: 65%;
+  }
+  .sec2-r {
+    height: fit-content;
+    width: 35%;
+    padding-top: 141px;
+    position: sticky;
+    top: 0px;
+  }
+  .new {
+    left: 260px;
+  }
+  .hot {
+    left: 260px;
+  }
+  .viral {
+    left: 250px;
+  }
+  .sec3-main {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+  .sec3-1and2 {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 60%;
+    gap: 80px;
+  }
+  .sec3-1 {
+    padding: 22px 0px;
+    width: 45%;
+  }
+  .sec3-2 {
+    width: 45%;
+  }
+  .sec3-3 {
+    width: 26%;
+    padding: 34px 0px;
+  }
+
+  .sec4-landr {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sec4-l {
+    padding-left: 20px;
+    width: 55%;
+  }
+  .sec4-r {
+    width: 45%;
+  }
+  .sec4-l-3-1-l {
+    width: 10%;
+  }
+  .sec4-l-3-2-l {
+    width: 10%;
+  }
+  .sec4-l-3-3-l {
+    width: 10%;
+  }
+  .sec4-l-3-4-l {
+    width: 10%;
+  }
+  .identity4-l {
+    width: 16%;
+  }
+  .identity5-l {
+    width: 16%;
+  }
+  .identity6-l {
+    width: 16%;
+  }
+  .sec5-container {
+    width: 98%;
+  }
+  .sec5-upper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sec5-u-1 {
+    width: 28%;
+    height: 350px;
+  }
+  .sec5-u-1-h {
+    padding-bottom: 30px;
+  }
+  .sec5-u-1-p {
+    font-size: 22px;
+  }
+  .sec5-mix-u2-u3 {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 70px;
+    width: 72%;
+  }
+  .sec5-u-2 {
+    width: 25%;
+  }
+  .sec5-u-3 {
+    width: 70%;
+  }
+  .sec5-u-2-h {
+    padding-left: 28px;
+  }
+  .sec5-l {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  .sec5-l-l {
+    width: 50%;
+  }
+  .sec5-l-r {
+    width: 50%;
+    padding-top: 3px;
+  }
+}
